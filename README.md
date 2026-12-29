@@ -9,7 +9,7 @@
 
 
 ## My Socials
-![Static Badge](https://img.shields.io/badge/youtube-red?style=for-the-badge&logo=youtube)
-![Static Badge](https://img.shields.io/badge/instagram-purple?style=for-the-badge&logo=instagram)
-![Static Badge](https://img.shields.io/badge/twitter-black?style=for-the-badge&logo=x)
+[![Static Badge](https://img.shields.io/badge/youtube-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@com.lyskyuh)
+[![Static Badge](https://img.shields.io/badge/instagram-purple?style=for-the-badge&logo=instagram)](https://www.instagram.com/l.ysky/)
+[![Static Badge](https://img.shields.io/badge/twitter-black?style=for-the-badge&logo=x)](https://x.com/lyskyuh)
 
